@@ -4,7 +4,17 @@
 
 > **必装依赖：请先在 Emby Server 上安装 Playback Reporting。** 本插件通过它读取播放记录。仅安装 DIAN115 观影报告插件无法获取这些统计数据。
 
-[下载 v0.3.0 安装包](https://github.com/Wning-ady/dian115-emby-watch-reports/releases/download/v0.3.0/emby-watch-reports-0.3.0.dian115p) · [查看全部版本](https://github.com/Wning-ady/dian115-emby-watch-reports/releases)
+[下载 v0.3.1 安装包](https://github.com/Wning-ady/dian115-emby-watch-reports/releases/download/v0.3.1/emby-watch-reports-0.3.1.dian115p) · [查看全部版本](https://github.com/Wning-ady/dian115-emby-watch-reports/releases)
+
+## DIAN115 自定义仓库
+
+在插件中心打开商店，添加以下仓库地址。
+
+```text
+https://raw.githubusercontent.com/Wning-ady/dian115-emby-watch-reports/main/plugin-market/index.json
+```
+
+该索引提供源码包的版本和下载信息。启用正式准入的宿主要求 `protected-v4` 签名包。若商店拒绝安装源码包，请从 Releases 下载 `.dian115p`，在第三方插件中心手动导入用于本机调试。详见 [DIAN115 市场规范](https://github.com/madbrolab/dian115/blob/main/docs/plugin-platform/guides/market.md)。
 
 ## 第一步：在 Emby 安装 Playback Reporting
 
@@ -48,7 +58,7 @@ mkdir -p dist
 node scripts/build-ui.mjs
 node --test tests/report.test.mjs
 node tests/poster-chromium.mjs
-node ~/.codex/skills/dian-plugin/scripts/check.mjs "$PWD/src" --pack "$PWD/dist/emby-watch-reports-0.3.0.dian115p"
+node ~/.codex/skills/dian-plugin/scripts/check.mjs "$PWD/src" --pack "$PWD/dist/emby-watch-reports-0.3.1.dian115p"
 ```
 
 浏览器测试默认使用 macOS 的 Google Chrome，可通过 `CHROME_BIN` 指定 Chromium。SQLite 测试使用 Node.js 的 `node:sqlite`，建议 Node.js 24。安装包供本地 DIAN115 调试导入。代码独立实现，Playback Reporting 查询流程参考 [MoviePilot EmbyReporter](https://github.com/thsrite/MoviePilot-Plugins/blob/d73b98f75ed5626e060e820b56e63869ba62cc69/docs/EmbyReporter.md) 和 [Playback Reporting](https://github.com/faush01/playback_reporting)。
