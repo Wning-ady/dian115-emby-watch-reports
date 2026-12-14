@@ -5,40 +5,5 @@
     "name": "Wning-ady · Emby 观影报告",
     "homepage": "https://github.com/Wning-ady/dian115-emby-watch-reports"
   },
-  "plugins": [
-    {
-      "id": "emby.watch-reports",
-      "name": "Emby 观影报告推送",
-      "version": "0.3.1",
-      "author": "Wning-ady",
-      "description": "为指定 Emby 用户生成观影日报与周报，并通过 Telegram 推送海报。",
-      "permissions": [
-        "browser"
-      ],
-      "declared_usage": {
-        "purpose": "读取所选用户的观影记录并用共享浏览器生成 PNG，通过 Bot 直接上传",
-        "sites": [
-          "用户配置的 Emby",
-          "api.telegram.org",
-          "用户指定的 Telegram API 和代理"
-        ],
-        "notifications": "按插件排期或手动向指定 Chat ID 发送图片",
-        "risk": "自定义 API 服务会收到机器人凭据和发送内容，请仅使用可信服务"
-      },
-      "homepage": "https://github.com/Wning-ady/dian115-emby-watch-reports",
-      "repository_url": "https://github.com/Wning-ady/dian115-emby-watch-reports",
-      "source_url": "https://github.com/Wning-ady/dian115-emby-watch-reports/releases/download/v0.3.1/emby-watch-reports-0.3.1.dian115p",
-      "delivery": "source",
-      "sha256": "3079e51f809fce80e504a928f22fbbc14466447cf4f8680fc49a60c9b13f0c0c",
-      "changelog": "补充插件作者和 v3 仓库索引。依赖 Emby Playback Reporting，源码包供本机导入。",
-      "keywords": [
-        "Emby",
-        "观影报告",
-        "Playback Reporting",
-        "Telegram",
-        "日报",
-        "周报"
-      ]
-    }
-  ]
+  "plugins": []
 }

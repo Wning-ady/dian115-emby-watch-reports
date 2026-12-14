@@ -2,19 +2,13 @@
 
 为 DIAN115 配置多个 Telegram Bot，每个 Bot 可勾选多个 Emby 账号。每位用户单独生成带用户名的观影海报和排行摘要，支持日报、周报和手动推送。
 
-> **必装依赖：请先在 Emby Server 上安装 Playback Reporting。** 本插件通过它读取播放记录。仅安装 DIAN115 观影报告插件无法获取这些统计数据。
+> **必装依赖：请先在 Emby Server 上安装 Playback Reporting。** 本插件通过它读取播放记录。仅在本机调试 DIAN115 观影报告插件无法获取这些统计数据。
 
-[下载 v0.3.1 安装包](https://github.com/Wning-ady/dian115-emby-watch-reports/releases/download/v0.3.1/emby-watch-reports-0.3.1.dian115p) · [查看全部版本](https://github.com/Wning-ady/dian115-emby-watch-reports/releases)
+[下载 v0.3.1 本机调试包](https://github.com/Wning-ady/dian115-emby-watch-reports/releases/download/v0.3.1/emby-watch-reports-0.3.1.dian115p) · [查看全部版本](https://github.com/Wning-ady/dian115-emby-watch-reports/releases)
 
-## DIAN115 自定义仓库
+## 发布状态
 
-在插件中心打开商店，添加以下仓库地址。
-
-```text
-https://raw.githubusercontent.com/Wning-ady/dian115-emby-watch-reports/main/plugin-market/index.json
-```
-
-该索引提供源码包的版本和下载信息。启用正式准入的宿主要求 `protected-v4` 签名包。若商店拒绝安装源码包，请从 Releases 下载 `.dian115p`，在第三方插件中心手动导入用于本机调试。详见 [DIAN115 市场规范](https://github.com/madbrolab/dian115/blob/main/docs/plugin-platform/guides/market.md)。
+当前只有本机源码调试包，市场索引暂时为空。正式版须经 DIAN115 编译 MCP 生成并验证 `protected-v4` 签名包后才会上架。详见 [DIAN115 市场规范](https://github.com/madbrolab/dian115/blob/main/docs/plugin-platform/guides/market.md)。
 
 ## 第一步：在 Emby 安装 Playback Reporting
 
@@ -27,10 +21,10 @@ https://raw.githubusercontent.com/Wning-ady/dian115-emby-watch-reports/main/plug
 
 参考 [Emby 官方插件安装指南](https://www.emby.media/support/articles/Plugins.html) 和 [Emby 社区关于播放历史的说明](https://emby.media/community/topic/115802-does-emby-save-full-user-play-history/)。
 
-## 第二步：安装 DIAN115 观影报告插件
+## 第二步：在本机调试 DIAN115 观影报告插件
 
-1. 从 [GitHub Releases](https://github.com/Wning-ady/dian115-emby-watch-reports/releases/latest) 的 **Assets** 下载后缀为 `.dian115p` 的文件，直接导入即可。
-2. 在 DIAN115「插件中心 → 第三方插件」选择安装包。已有版本可直接更新，原有账号、Bot 和排期会沿用。
+1. 从 [GitHub Releases](https://github.com/Wning-ady/dian115-emby-watch-reports/releases/tag/v0.3.1) 的 **Assets** 下载后缀为 `.dian115p` 的文件，仅供本机调试。
+2. 在 DIAN115「插件中心 → 第三方插件」手动导入调试包。
 3. 使用支持插件 API 3.10 或更高版本的 DIAN115，确认共享 Chromium 运行包可用，在该插件「更多 → 权限管理与显示」开启「浏览器控制」，用于生成推送图片。
 4. 在 Emby 控制台的「API 密钥」页面创建密钥。打开本插件，填写 DIAN115 能访问的 Emby 地址及密钥，点击「测试 Emby 并读取用户」。若提示找不到 Playback Reporting 接口，请检查第一步是否完成，并确认连接的是安装了该插件的服务器。
 
