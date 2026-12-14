@@ -2,7 +2,7 @@
   "schema_version": 3,
   "id": "emby.watch-reports",
   "name": "Emby 观影报告推送",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "为指定 Emby 用户生成观影日报与周报，并通过 Telegram 推送海报。",
   "requires": {
     "api": "3.10"
@@ -45,5 +45,5 @@
     "notifications": "按插件排期或手动向指定 Chat ID 发送图片",
     "risk": "自定义 API 服务会收到机器人凭据和发送内容，请仅使用可信服务"
   },
-  "author": "Wning-ady"
+  "author": "waning"
 }
