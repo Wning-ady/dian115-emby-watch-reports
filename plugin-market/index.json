@@ -38,7 +38,8 @@
         "Telegram",
         "日报",
         "周报"
-      ]
+      ],
+      "icon": "https://raw.githubusercontent.com/Wning-ady/dian115-emby-watch-reports/main/plugin-market/icons/emby.watch-reports.svg"
     }
   ]
 }

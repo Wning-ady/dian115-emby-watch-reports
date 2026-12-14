@@ -1,18 +1,22 @@
-# Emby 观影报告推送
+# <img src="plugin-market/icons/emby.watch-reports.svg" width="40" height="40" align="absmiddle" alt=""> Emby 观影报告推送
 
-为 DIAN115 配置多个 Telegram Bot，每个 Bot 可勾选多个 Emby 账号。每位用户单独生成带用户名的观影海报和排行摘要，支持日报、周报和手动推送。
-
-> **必装依赖：请先在 Emby Server 上安装 Playback Reporting。** 本插件通过它读取播放记录。仅在本机调试 DIAN115 观影报告插件无法获取这些统计数据。
-
-[下载 v0.3.2 正式签名包](https://github.com/Wning-ady/dian115-emby-watch-reports/releases/download/v0.3.2/emby.watch-reports-96f4259e-46d2-40be-baf3-45188735aef6.dian115p) · [查看全部版本](https://github.com/Wning-ady/dian115-emby-watch-reports/releases)
-
-## DIAN115 自定义仓库
-
-在插件中心的商店添加以下订阅地址，刷新后选择「Emby 观影报告推送」。正式版由 DIAN115 编译 MCP 签发，格式为 `protected-v4`，签名作者为 `waning`。旧版 v0.3.0 和 v0.3.1 仅供本机调试。
+在 DIAN115「插件中心 → 管理仓库」添加以下地址，刷新后搜索「Emby 观影报告推送」。
 
 ```text
 https://raw.githubusercontent.com/Wning-ady/dian115-emby-watch-reports/main/plugin-market/index.json
 ```
+
+## 插件一览
+
+| 插件 ID | 名称 | 功能 | 版本 |
+| --- | --- | --- | --- |
+| `emby.watch-reports` | Emby 观影报告推送 | 每个 Telegram Bot 可选择多个 Emby 账号，按账号生成独立海报，展示观影时长、播放次数和电影、剧集排行。日报和周报可分别定时，也可手动预览和发送。 | 0.3.2 |
+
+> **必装依赖**　请先在 Emby Server 安装 Playback Reporting 并重启服务，否则插件无法读取播放记录。
+
+正式版由 DIAN115 编译 MCP 签发，签名作者为 `waning`，格式为 `protected-v4`。v0.3.0 和 v0.3.1 仅供本机调试。
+
+[下载 v0.3.2 正式签名包](https://github.com/Wning-ady/dian115-emby-watch-reports/releases/download/v0.3.2/emby.watch-reports-96f4259e-46d2-40be-baf3-45188735aef6.dian115p) · [查看全部版本](https://github.com/Wning-ady/dian115-emby-watch-reports/releases)
 
 ## 第一步：在 Emby 安装 Playback Reporting
 
